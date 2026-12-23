@@ -140,3 +140,11 @@ Interactive testing is also available in **Swagger UI** at `http://localhost:300
 3. Configure **Build Command**: `npm install` and **Start Command**: `npm start`.
 4. Set environment variables: `NODE_ENV=production`, `JWT_SECRET=<strong-random-secret>`, `JWT_EXPIRES_IN=1d`, `CORS_ORIGIN=*`.
 5. Verify via `/api/health` and `/api-docs`.
+6. ![Uploading Screenshot 2026-12-23 145822.png…]()
+7. ![Uploading image.png…]()
+8. ![Uploading image.png…]()
+9. ![Uploading image.png…]()
+
+
+
+
